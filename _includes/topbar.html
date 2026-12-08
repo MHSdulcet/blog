@@ -1,0 +1,57 @@
+<header id="topbar-wrapper" aria-label="顶部导航">
+  <div id="topbar" class="lumen-topbar">
+    <button type="button" id="sidebar-trigger" class="lumen-icon-button" aria-label="菜单">
+      <i class="fas fa-bars fa-fw"></i>
+    </button>
+
+    <a class="lumen-brand" id="topbar-title" href="{{ '/' | relative_url }}">
+      {{- site.title -}}<span>.</span>
+    </a>
+
+    <nav class="lumen-nav" aria-label="主导航">
+      <a href="{{ '/' | relative_url }}" {% if page.layout == 'home' %}aria-current="page"{% endif %}>首页</a>
+      {% for tab in site.tabs %}
+        <a href="{{ tab.url | relative_url }}" {% if tab.url == page.url %}aria-current="page"{% endif %}>
+          {{- tab.title -}}
+        </a>
+      {% endfor %}
+    </nav>
+
+    <div class="lumen-topbar-actions">
+      <button type="button" id="search-trigger" class="lumen-icon-button" aria-label="搜索">
+        <i class="fas fa-search fa-fw"></i>
+      </button>
+
+      <search id="search">
+        <i class="fas fa-search fa-fw" aria-hidden="true"></i>
+        <input
+          id="search-input"
+          class="form-control"
+          type="search"
+          aria-label="搜索文章"
+          autocomplete="off"
+          placeholder="{{ site.data.locales[include.lang].search.hint | capitalize }}..."
+        >
+      </search>
+
+      <button type="button" id="search-cancel">
+        {{- site.data.locales[include.lang].search.cancel -}}
+      </button>
+
+      <a
+        class="lumen-icon-button"
+        href="https://github.com/{{ site.github.username }}"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="GitHub"
+      >
+        <i class="fab fa-github"></i>
+      </a>
+
+      <button type="button" class="lumen-icon-button" id="lumen-theme-toggle" aria-label="切换深浅色">
+        <i class="fa-regular fa-sun lumen-theme-light"></i>
+        <i class="fa-regular fa-moon lumen-theme-dark"></i>
+      </button>
+    </div>
+  </div>
+</header>

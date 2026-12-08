@@ -1,0 +1,163 @@
+---
+layout: default
+---
+
+{% include lang.html %}
+{% assign recent_posts = site.posts | slice: 0, 4 %}
+
+<div class="lumen-home">
+  <section class="lumen-hero" id="home">
+    <div
+      class="lumen-hero-media"
+      style="--hero-image: url('{{ '/assets/img/ocean-dusk.jpg' | relative_url }}')"
+      aria-hidden="true"
+    ></div>
+    <div class="lumen-hero-shade" aria-hidden="true"></div>
+
+    <div class="lumen-hero-content">
+      <p class="lumen-hero-kicker">{{ site.data.lumen.hero.kicker }}</p>
+      <h1>
+        {{ site.data.lumen.hero.first_name }}
+        <em>{{ site.data.lumen.hero.last_name }}</em>
+      </h1>
+      <p class="lumen-hero-motto">{{ site.data.lumen.hero.motto }}</p>
+    </div>
+
+    <nav class="lumen-hero-index" aria-label="首页目录">
+      <a href="#intro"><span>01</span>介绍</a>
+      <a href="#recent"><span>02</span>最近文章</a>
+      <a href="#places"><span>03</span>足迹</a>
+      <a href="#archive"><span>04</span>归档</a>
+      <a href="#about"><span>05</span>关于</a>
+    </nav>
+  </section>
+
+  <section class="lumen-section lumen-intro" id="intro">
+    <div>
+      <p class="lumen-section-number">01</p>
+      <p class="lumen-eyebrow">About this space</p>
+      <h2>一个关于<br><em>慢思考</em>的地方。</h2>
+    </div>
+    <div class="lumen-intro-copy">
+      <p class="lumen-lead">{{ site.data.lumen.intro.lead }}</p>
+      <blockquote>{{ site.data.lumen.intro.quote }}</blockquote>
+      <p>{{ site.data.lumen.intro.body }}</p>
+      <div class="lumen-actions">
+        <a class="lumen-button lumen-button-primary" href="#recent">开始阅读</a>
+        <a class="lumen-button" href="{{ '/about/' | relative_url }}">关于我</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="lumen-section lumen-posts" id="recent">
+    <div class="lumen-section-heading">
+      <div>
+        <p class="lumen-section-number">02</p>
+        <p class="lumen-eyebrow">Latest writing</p>
+        <h2>最近文章</h2>
+      </div>
+      <p>记录正在发生的思考，<br>不追求完整，只保持诚实。</p>
+    </div>
+
+    <div class="lumen-post-grid">
+      {% for post in recent_posts %}
+        <a class="lumen-post-card" href="{{ post.url | relative_url }}">
+          <div>
+            <div class="lumen-post-top">
+              <span class="lumen-post-number">{{ forloop.index | prepend: '0' | slice: -2, 2 }}</span>
+              <span>{{ post.categories.first | default: '随笔' }}</span>
+            </div>
+            <h3>{{ post.title }}</h3>
+            <p>
+              {{ post.description | default: post.excerpt | strip_html | strip_newlines | truncate: 112 }}
+            </p>
+          </div>
+          <div class="lumen-post-foot">
+            <div>
+              {% for tag in post.tags limit: 2 %}
+                <span class="lumen-tag">{{ tag }}</span>
+              {% endfor %}
+            </div>
+            <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%Y.%m.%d' }}</time>
+            <span class="lumen-post-arrow" aria-hidden="true">↗</span>
+          </div>
+        </a>
+      {% endfor %}
+    </div>
+    <a class="lumen-more" href="{{ '/archives/' | relative_url }}">查看全部文章 <span>→</span></a>
+  </section>
+
+  <section class="lumen-section lumen-places" id="places">
+    <div class="lumen-places-intro">
+      <p class="lumen-section-number">03</p>
+      <p class="lumen-eyebrow">Footprints</p>
+      <h2>在移动中<br>重新校准生活。</h2>
+      <p>旅行不是离开日常，而是换一双眼睛再看它。以下是一些曾经短暂停留、留下过片段的地方。</p>
+    </div>
+    <div class="lumen-place-list">
+      {% for place in site.data.lumen.places %}
+        <div class="lumen-place-row">
+          <span>{{ forloop.index | prepend: '0' | slice: -2, 2 }}</span>
+          <strong>{{ place.name }}</strong>
+          <p>{{ place.note }}</p>
+          <time>{{ place.time }}</time>
+        </div>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="lumen-section lumen-archive" id="archive">
+    <div class="lumen-section-heading">
+      <div>
+        <p class="lumen-section-number">04</p>
+        <p class="lumen-eyebrow">Archive</p>
+        <h2>写作归档</h2>
+      </div>
+      <p>按年份整理，<br>共 {{ site.posts | size }} 篇文章。</p>
+    </div>
+
+    {% assign years = site.posts | group_by_exp: 'post', "post.date | date: '%Y'" %}
+    <div class="lumen-archive-list">
+      {% for year in years %}
+        <section>
+          <h3>{{ year.name }}</h3>
+          <ul>
+            {% for post in year.items %}
+              <li>
+                <a href="{{ post.url | relative_url }}">
+                  <span>{{ post.title }}</span>
+                  <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%m/%d' }}</time>
+                </a>
+              </li>
+            {% endfor %}
+          </ul>
+        </section>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="lumen-section lumen-about" id="about">
+    <p class="lumen-section-number">05</p>
+    <div class="lumen-about-card">
+      <div class="lumen-monogram" aria-hidden="true">L</div>
+      <div class="lumen-about-copy">
+        <p class="lumen-eyebrow">About me</p>
+        <h2>{{ site.data.lumen.about.title }}</h2>
+        <p>{{ site.data.lumen.about.bio }}</p>
+        <p>{{ site.data.lumen.about.note }}</p>
+        <div class="lumen-about-links">
+          <a href="https://github.com/{{ site.github.username }}">GitHub <span>↗</span></a>
+          <a href="mailto:{{ site.social.email }}">Email <span>↗</span></a>
+        </div>
+      </div>
+      <dl class="lumen-facts">
+        {% for fact in site.data.lumen.about.facts %}
+          <div>
+            <dt>{{ fact.label }}</dt>
+            <dd>{{ fact.value }}</dd>
+          </div>
+        {% endfor %}
+      </dl>
+    </div>
+  </section>
+</div>

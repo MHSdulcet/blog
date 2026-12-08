@@ -1,0 +1,45 @@
+hero:
+  kicker: "Design · Code · Everyday Notes"
+  first_name: Lumen
+  last_name: Lin
+  motto: 在漫长日常里，收集微光。
+
+intro:
+  title: 一个关于慢思考的地方。
+  lead: 我记录设计、代码与生活之间那些容易被忽略的连接。相信清晰的思考需要时间，也相信好东西值得被慢慢做出来。
+  quote: 让复杂留在系统里，把简单与温度留给人。
+  body: 这里会更新项目手记、阅读摘录、城市漫游，以及偶尔冒出的一些问题。没有固定主题，只有持续发生的好奇心。
+
+places:
+  - name: 厦门
+    note: 海风、旧街与漫长的夏
+    time: 2025 — Now
+  - name: 京都
+    note: 雨后的石板路
+    time: 2026.04
+  - name: 杭州
+    note: 山色与树影之间
+    time: 2026.02
+  - name: 大理
+    note: 风把时间吹得很慢
+    time: 2025.10
+  - name: 东京
+    note: 在人群中保持安静
+    time: 2025.06
+  - name: 青岛
+    note: 沿海岸线一直走
+    time: 2024.08
+
+about:
+  title: 你好，我是 Lumen。
+  bio: 一名关注产品、设计与前端实现的创作者。喜欢把模糊的问题整理成清晰的系统，也喜欢用照片和文字保存那些不够重要的瞬间。
+  note: 目前生活在厦门。正在学习更耐心地工作，也更认真地生活。
+  facts:
+    - label: 现在
+      value: 独立产品与设计
+    - label: 兴趣
+      value: 界面 · 系统 · 摄影
+    - label: 坐标
+      value: 中国 · 厦门
+    - label: 状态
+      value: 持续记录中
