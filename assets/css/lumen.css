@@ -223,15 +223,15 @@ body:not([data-page-layout="home"]) #main-wrapper {
   padding-top: 110px;
 }
 
-.lumen-theme-dark {
+#lumen-theme-toggle .lumen-theme-dark {
   display: none;
 }
 
-[data-bs-theme="dark"] .lumen-theme-light {
+[data-bs-theme="dark"] #lumen-theme-toggle .lumen-theme-light {
   display: none;
 }
 
-[data-bs-theme="dark"] .lumen-theme-dark {
+[data-bs-theme="dark"] #lumen-theme-toggle .lumen-theme-dark {
   display: block;
 }
 
