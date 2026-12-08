@@ -17,8 +17,7 @@ layout: default
     <div class="lumen-hero-content">
       <p class="lumen-hero-kicker">{{ site.data.lumen.hero.kicker }}</p>
       <h1>
-        {{ site.data.lumen.hero.first_name }}
-        <em>{{ site.data.lumen.hero.last_name }}</em>
+        {{- site.data.lumen.hero.first_name -}}<em>{{- site.data.lumen.hero.last_name -}}</em>
       </h1>
       <p class="lumen-hero-motto">{{ site.data.lumen.hero.motto }}</p>
     </div>
@@ -139,7 +138,7 @@ layout: default
   <section class="lumen-section lumen-about" id="about">
     <p class="lumen-section-number">05</p>
     <div class="lumen-about-card">
-      <div class="lumen-monogram" aria-hidden="true">L</div>
+      <div class="lumen-monogram" aria-hidden="true">{{ site.title | slice: 0, 1 }}</div>
       <div class="lumen-about-copy">
         <p class="lumen-eyebrow">About me</p>
         <h2>{{ site.data.lumen.about.title }}</h2>
