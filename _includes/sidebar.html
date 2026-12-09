@@ -37,6 +37,12 @@
         </li>
         <!-- .nav-item -->
       {% endfor %}
+      <li class="nav-item{% if page.url == '/spring/' %}{{ " active" }}{% endif %}">
+        <a href="{{ '/spring/' | relative_url }}" class="nav-link">
+          <i class="fa-fw fas fa-seedling"></i>
+          <span>春季</span>
+        </a>
+      </li>
     </ul>
   </nav>
 

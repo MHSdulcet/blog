@@ -14,18 +14,21 @@ places:
   - name: 杭州
     note: 生活、写作与漫长的雨
     time: 2025 — Now
-  - name: 京都
-    note: 雨后的石板路
-    time: 2026.04
-  - name: 大理
-    note: 风把时间吹得很慢
-    time: 2025.10
-  - name: 东京
-    note: 在人群中保持安静
-    time: 2025.06
-  - name: 青岛
-    note: 沿海岸线一直走
-    time: 2024.08
+  - name: 天台山
+    note: 国清寺与山中的夏天
+    time: 2026.08
+  - name: 暹粒
+    note: 吴哥窟的落日
+    time: 2026.07
+  - name: 兰卡威
+    note: 海风与岛屿之间
+    time: 2026.07
+  - name: 槟城
+    note: 旧街、雨和南洋
+    time: 2026.07
+  - name: 吉隆坡
+    note: 热带的城市夜色
+    time: 2026.07
 
 about:
   title: 你好，我是 MHSdulcet。

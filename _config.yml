@@ -226,6 +226,7 @@ exclude:
   - "*.config.js"
   - "package*.json"
   - jekyll-theme-chirpy-master
+  - 模板
 
 jekyll-archives:
   enabled: [categories, tags]

@@ -1,6 +1,6 @@
 # MHSdulcet Blog
 
-基于 Chirpy 7.6.0 的中文个人博客，包含沉浸式首页、文章搜索、分类、标签、归档、深色模式和 PWA。
+基于 Chirpy 7.6.0 的中文个人博客，包含沉浸式首页、足迹地图、独立 Spring 风格、文章搜索、分类、标签、归档、深色模式和 PWA。
 
 ## 本地运行
 
@@ -19,6 +19,10 @@ bundle.bat exec jekyll serve --host 127.0.0.1 --port 4000
 - `_layouts/home.html`：首页结构与文章列表。
 - `_posts/`：文章正文，文件名格式为 `YYYY-MM-DD-slug.md`。
 - `_tabs/`：分类、标签、归档和关于页。
+- `_data/footprint.yml`：足迹地点、日期、坐标和地点文字。
+- `_layouts/footprint.html`：可缩放的世界足迹地图。
+- `spring/index.html`：独立的 `/spring/` 春季版首页。
+- `spring/posts/`：春季版文章入口。
 - `assets/css/lumen.css`：首页与导航视觉样式。
 - `assets/img/ocean-dusk.jpg`：首屏照片。
 

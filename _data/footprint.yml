@@ -1,0 +1,168 @@
+# 长居
+- id: hangzhou
+  name: 杭州
+  date: "2025"
+  lat: 30.2741
+  lng: 120.1551
+  type: lived
+  content:
+    - type: text
+      value: 生活、写作与漫长的雨。能迎着春风伴着月色在操场一圈一圈走着的日子令人留恋，因为明天仍有无数不期而遇的美好。
+
+# 2015—2024
+- id: nanjing
+  name: 南京
+  date: "2025-08"
+  lat: 32.0603
+  lng: 118.7969
+  type: visited
+  visits: ["2015"]
+
+- id: beijing
+  name: 北京
+  date: "2016"
+  lat: 39.9042
+  lng: 116.4074
+  type: visited
+
+- id: xiamen
+  name: 厦门
+  date: "2017"
+  lat: 24.4798
+  lng: 118.0894
+  type: visited
+
+- id: da-nang
+  name: 岘港
+  date: "2018"
+  lat: 16.0544
+  lng: 108.2022
+  type: visited
+
+- id: kaifeng
+  name: 开封
+  date: "2019"
+  lat: 34.7972
+  lng: 114.3076
+  type: visited
+
+- id: luoyang
+  name: 洛阳
+  date: "2019"
+  lat: 34.6197
+  lng: 112.4540
+  type: visited
+
+- id: xian
+  name: 西安
+  date: "2023"
+  lat: 34.3416
+  lng: 108.9398
+  type: visited
+
+- id: ningbo
+  name: 宁波
+  date: "2024"
+  lat: 29.8683
+  lng: 121.5440
+  type: visited
+
+# 2025
+- id: changsha
+  name: 长沙
+  date: "2025-06"
+  lat: 28.2282
+  lng: 112.9388
+  type: visited
+
+- id: yueyang
+  name: 岳阳
+  date: "2025-06"
+  lat: 29.3570
+  lng: 113.1292
+  type: visited
+
+- id: chengdu
+  name: 成都
+  date: "2025-06"
+  lat: 30.5728
+  lng: 104.0668
+  type: visited
+
+- id: leshan
+  name: 乐山
+  date: "2025-06"
+  lat: 29.5523
+  lng: 103.7659
+  type: visited
+
+- id: qiandao-lake
+  name: 千岛湖
+  date: "2025-07"
+  lat: 29.6050
+  lng: 119.0400
+  type: visited
+
+- id: huzhou
+  name: 湖州
+  date: "2025-07"
+  lat: 30.8943
+  lng: 120.0868
+  type: visited
+
+- id: suzhou
+  name: 苏州
+  date: "2025-08"
+  lat: 31.2989
+  lng: 120.5853
+  type: visited
+
+# 2026
+- id: shenzhen
+  name: 深圳
+  date: "2026-01"
+  lat: 22.5431
+  lng: 114.0579
+  type: visited
+
+- id: kuala-lumpur
+  name: 吉隆坡
+  date: "2026-07"
+  lat: 3.1390
+  lng: 101.6869
+  type: visited
+
+- id: penang
+  name: 槟城
+  date: "2026-07"
+  lat: 5.4141
+  lng: 100.3288
+  type: visited
+
+- id: langkawi
+  name: 兰卡威
+  date: "2026-07"
+  lat: 6.3500
+  lng: 99.8000
+  type: visited
+
+- id: siem-reap
+  name: 暹粒 · 吴哥窟
+  date: "2026-07"
+  lat: 13.3671
+  lng: 103.8448
+  type: visited
+
+- id: tiantai-guoqing
+  name: 天台国清寺
+  date: "2026-08"
+  lat: 29.1758
+  lng: 121.0436
+  type: visited
+
+- id: tiantai-mountain
+  name: 天台山
+  date: "2026-08"
+  lat: 29.2000
+  lng: 121.0500
+  type: visited

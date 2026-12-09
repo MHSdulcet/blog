@@ -3,7 +3,7 @@
 title: 关于
 permalink: /about/
 icon: fas fa-info-circle
-order: 4
+order: 5
 ---
 
 ## 你好，我是 MHSdulcet
