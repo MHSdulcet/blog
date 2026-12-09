@@ -10,7 +10,7 @@ order: 5
 
 一名关注产品、设计与前端实现的创作者。喜欢把模糊的问题整理成清晰的系统，也喜欢用照片和文字保存那些不够重要的瞬间。
 
-目前生活在杭州。正在学习更耐心地工作，也更认真地生活。
+从 2007 年起长居杭州。正在学习更耐心地工作，也更认真地生活。
 
 ### 关于这个博客
 
@@ -19,4 +19,4 @@ order: 5
 ### 联系我
 
 - GitHub：[MHSdulcet](https://github.com/MHSdulcet)
-- Email：[hello@example.com](mailto:hello@example.com)
+- Email：[224463536@qq.com](mailto:224463536@qq.com)

@@ -1,5 +1,5 @@
 ---
-title: "寻找自己"
+title: "FIND MY SELF"
 date: 2026-03-27 10:53:47 +0800
 categories: [随笔]
 tags: [自我, 思考, 成长]
